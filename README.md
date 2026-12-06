@@ -22,7 +22,7 @@ and tested on a Basys 3 FPGA for an EE 301 course project at CSULB.
 [View the project report](https://docs.google.com/document/d/17Yk7vzuFfJAAxrJ_Wpt5jjkYgNIKb9F2meQsLkwS9x4/edit?usp=sharing)
 
 ## Simulation Results
-![Simulation results](https://drive.google.com/file/d/1R7N3dwRMuwN4QJ3bGhSnSxh2rPiGX0Dt/view?usp=sharing)
+[Simulation results](https://drive.google.com/file/d/1R7N3dwRMuwN4QJ3bGhSnSxh2rPiGX0Dt/view?usp=sharing)
 
 ## Hardware Demonstrations
 - [Nickel sequence followed by a dime](https://drive.google.com/file/d/1IFPNGLUexmkaPwftB62XZnhOII4qREyx/view?usp=sharing)
